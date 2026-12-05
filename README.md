@@ -10,6 +10,16 @@ Chat, code, talk, search your files and make images with open models. Your chats
 
 ![Local Studio](assets/chat-light.jpg)
 
+## What it does
+
+- **Chat** with an agent that searches the web, reads your documents and answers from your own files.
+- **Code:** an explorer, editor and terminal beside the agent, which edits with diff previews and one-click Undo and runs your tests.
+- **It looks at its work** *(new)*: a vision model sees the charts and pages it makes, and can be sent back to check before it says it's done.
+- **Voice** *(preview)*, **file search**, **computer use** *(experimental)* and **image generation**, all on this Mac.
+- **Models:** Qwen4 35B-A3B *(new)*, Qwen3.8, Inkling 2 Mini, Gemma 4, LFM and any MLX or GGUF model from Hugging Face.
+
+More on the [website](https://vinoth12940.github.io/local-studio-releases/).
+
 ## Install
 
 1. Download the latest `Local-Studio-<version>.dmg` from [Releases](https://github.com/vinoth12940/local-studio-releases/releases/latest).

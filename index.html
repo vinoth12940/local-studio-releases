@@ -79,8 +79,8 @@ a{color:var(--brand)}
 <h2>Why Local Studio</h2>
 <ul class="why">
   <li><b>Private by design.</b> Models run on your Mac. Conversations, documents, the file index and voice audio never leave it. The app itself loads nothing from the internet.</li>
-  <li><b>Fast on Apple Silicon.</b> MLX models with DFlash and DSpark speculative decoding run 2&ndash;3&times; faster than plain decoding. Any GGUF model runs on llama.cpp.</li>
-  <li><b>It does the work.</b> Every chat is an agent. It can search the web, read your documents, edit code and run your tests, asking before anything changes.</li>
+  <li><b>Fast on Apple Silicon.</b> MLX models with DFlash and DSpark speculative decoding run 2&ndash;3&times; faster than plain decoding, and Qwen4 35B-A3B writes code at about 87 tok/s with multi-token prediction on oMLX (M4 Pro). Any GGUF model runs on llama.cpp.</li>
+  <li><b>It does the work, and checks it.</b> Every chat is an agent. It can search the web, read your documents, edit code and run your tests, asking before anything changes. It can look at the charts and pages it makes, and check its work before it says it's done.</li>
   <li><b>One app.</b> Chat, a coding workbench, voice, file search, computer use and image generation share one model library.</li>
 </ul>
 
@@ -90,15 +90,15 @@ a{color:var(--brand)}
   <div class="card"><img src="assets/voice.jpg" alt="The Voice view speaking an answer, with the transcript and voice picker" loading="lazy"><h3>Voice <small style="color:var(--muted);font-weight:400">(preview)</small></h3><p>Talk hands-free and interrupt any time. The microphone is echo-cancelled, there are 13 voices, and speech is recognized and spoken on this Mac.</p></div>
   <div class="card"><img src="assets/files.jpg" alt="Search finding a warranty PDF with the matching passage highlighted" loading="lazy"><h3>Search your files</h3><p>Describe what you're looking for. It finds documents, PDFs and scans, photos, voice memos and videos, and opens the page where it matched.</p></div>
   <div class="card"><img src="assets/images.jpg" alt="The Images view with generated pictures in the library" loading="lazy"><h3>Images</h3><p>Text-to-image with Qwen-Image 2.1, Z-Image Turbo or FLUX.2 Klein, with live progress, seeds and a library.</p></div>
+  <div class="card"><img src="assets/pictures.jpg" alt="The agent drew a chart, looked at it, saw the legend covering the bars, fixed it and looked again" loading="lazy"><h3>It looks at its work <small style="color:var(--muted);font-weight:400">(new)</small></h3><p>A vision model sees the pictures and PDF pages it reads, so it can check the chart or page it made and fix what looks wrong. Another switch sends it back to check before it says it's done.</p></div>
+  <div class="card"><img src="assets/models.jpg" alt="The model library with Qwen4 35B-A3B, Inkling 2 Mini and the other curated models" loading="lazy"><h3>Model library</h3><p>One-click downloads of curated models, now including Qwen4 35B-A3B on oMLX or llama.cpp, plus any MLX or GGUF model from Hugging Face.</p></div>
 </div>
 <ul class="list" style="margin-top:22px">
   <li><b>Chat</b> with thinking you can open, live tool steps, attachments (images, PDFs, Word, Excel, code), and speed shown under every reply.</li>
   <li><b>Your documents in chat.</b> Turn on <b>My files</b> and it answers from your own documents, naming the ones it used.</li>
   <li><b>Computer use</b> <i>(experimental)</i>. It drives an isolated Chrome or your Mac apps, with per-app permissions and an approval for every risky step.</li>
-  <li><b>Model library.</b> One-click downloads of curated models, plus any MLX or GGUF model from Hugging Face.</li>
   <li><b>Local API.</b> OpenAI- and Anthropic-compatible endpoints at <code>http://127.0.0.1:8080/v1</code> for your own scripts and apps.</li>
 </ul>
-<p style="margin-top:18px"><img class="shot" src="assets/models.jpg" alt="The model library" loading="lazy"></p>
 
 <h2 id="install">Install</h2>
 <ol class="list">
@@ -112,7 +112,7 @@ a{color:var(--brand)}
 <ul class="list">
   <li><b>Mac:</b> Apple Silicon (M1 or newer), macOS 14 Sonoma or later.</li>
   <li><b>Memory:</b> 16 GB for small models, 32 GB or more for the larger ones; 48 GB is recommended.</li>
-  <li><b>Disk:</b> about 3 GB for the engines, plus 3&ndash;25 GB per model.</li>
+  <li><b>Disk:</b> about 3 GB for the engines, plus 1&ndash;37 GB per model.</li>
   <li><b>Internet:</b> for setup, model downloads and web search. Everything else works offline.</li>
 </ul>
 
@@ -120,7 +120,9 @@ a{color:var(--brand)}
 <ul class="list">
   <li><b>Search your files:</b> Settings &rarr; Search. It downloads its model (1.3 GB) and components (about 1 GB) once, then indexes in the background.</li>
   <li><b>Computer use:</b> Settings &rarr; Computer access. It needs <a href="https://github.com/trycua/cua">CuaDriver</a> 0.28.2 or newer, with its Accessibility and Screen Recording permissions, and Google Chrome.</li>
-  <li><b>Voice</b> <i>(preview)</i>: Settings &rarr; Voice and web answers. The same section turns on the live-facts check for voice and faster web answers.</li>
+  <li><b>Voice</b> <i>(preview)</i>: Settings &rarr; Voice and web. The same section turns on the live-facts check for voice and faster web answers.</li>
+  <li><b>Pictures and checking its work:</b> Settings &rarr; Voice and web &rarr; <i>Let the model look at pictures</i> (needs a model marked Vision) and <i>Check work before finishing</i>.</li>
+  <li><b>Qwen4 on oMLX, updating from 1.8.2 or older:</b> run Settings &rarr; <b>Update engines</b> once first; the Model library says so if you forget.</li>
 </ul>
 
 <h2 id="shortcuts">Handy shortcuts</h2>
