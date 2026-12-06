@@ -86,14 +86,15 @@ a{color:var(--brand)}
 
 <h2 id="what">What it does</h2>
 <div class="grid">
-  <div class="card"><img src="assets/code.jpg" alt="The Code view: file explorer, editor, terminal and the agent fixing a failing test" loading="lazy"><h3>Code</h3><p>An explorer, editor and real terminal beside the agent, which edits files with diff previews and one-click Undo, runs your tests, and has <code>/review</code>, <code>/test</code> and <code>/commit</code>.</p></div>
-  <div class="card"><img src="assets/voice.jpg" alt="The Voice view speaking an answer, with the transcript and voice picker" loading="lazy"><h3>Voice <small style="color:var(--muted);font-weight:400">(preview)</small></h3><p>Talk hands-free and interrupt any time. The microphone is echo-cancelled, there are 13 voices, and speech is recognized and spoken on this Mac.</p></div>
+  <div class="card"><img src="assets/code.jpg" alt="The Code view: file explorer, editor, terminal and the agent fixing a failing test" loading="lazy"><h3>Code</h3><p>An explorer, editor and real terminal beside the agent, which edits files with diff previews and one-click Undo, runs your tests, and has <code>/review</code>, <code>/test</code> and <code>/commit</code>. New: a workbench with Markdown preview, search and replace, git actions and a split editor, and real language servers for completion and live errors.</p></div>
+  <div class="card"><img src="assets/voice.jpg" alt="The Voice view speaking an answer: the conversation as a thread, the words lit as they are spoken, a warm light and the call capsule" loading="lazy"><h3>Voice <small style="color:var(--muted);font-weight:400">(new look)</small></h3><p>Talk hands-free and interrupt any time. The conversation reads like a chat, the words light up as they are spoken, and a warm light follows the voice. 13 voices, an echo-cancelled microphone, and speech recognized and spoken on this Mac.</p></div>
   <div class="card"><img src="assets/files.jpg" alt="Search finding a warranty PDF with the matching passage highlighted" loading="lazy"><h3>Search your files</h3><p>Describe what you're looking for. It finds documents, PDFs and scans, photos, voice memos and videos, and opens the page where it matched.</p></div>
   <div class="card"><img src="assets/images.jpg" alt="The Images view with generated pictures in the library" loading="lazy"><h3>Images</h3><p>Text-to-image with Qwen-Image 2.1, Z-Image Turbo or FLUX.2 Klein, with live progress, seeds and a library.</p></div>
   <div class="card"><img src="assets/pictures.jpg" alt="The agent drew a chart, looked at it, saw the legend covering the bars, fixed it and looked again" loading="lazy"><h3>It looks at its work <small style="color:var(--muted);font-weight:400">(new)</small></h3><p>A vision model sees the pictures and PDF pages it reads, so it can check the chart or page it made and fix what looks wrong. Another switch sends it back to check before it says it's done.</p></div>
   <div class="card"><img src="assets/models.jpg" alt="The model library with Qwen4 35B-A3B, Inkling 2 Mini and the other curated models" loading="lazy"><h3>Model library</h3><p>One-click downloads of curated models, now including Qwen4 35B-A3B on oMLX or llama.cpp, plus any MLX or GGUF model from Hugging Face.</p></div>
 </div>
 <ul class="list" style="margin-top:22px">
+  <li><b>A sidebar that follows you</b> <i>(new)</i>. Chat, Code, Images and Voice each keep their own list: code sessions by folder, pictures by day.</li>
   <li><b>Chat</b> with thinking you can open, live tool steps, attachments (images, PDFs, Word, Excel, code), and speed shown under every reply.</li>
   <li><b>Your documents in chat.</b> Turn on <b>My files</b> and it answers from your own documents, naming the ones it used.</li>
   <li><b>Computer use</b> <i>(experimental)</i>. It drives an isolated Chrome or your Mac apps, with per-app permissions and an approval for every risky step.</li>
@@ -120,8 +121,9 @@ a{color:var(--brand)}
 <ul class="list">
   <li><b>Search your files:</b> Settings &rarr; Search. It downloads its model (1.3 GB) and components (about 1 GB) once, then indexes in the background.</li>
   <li><b>Computer use:</b> Settings &rarr; Computer access. It needs <a href="https://github.com/trycua/cua">CuaDriver</a> 0.28.2 or newer, with its Accessibility and Screen Recording permissions, and Google Chrome.</li>
-  <li><b>Voice</b> <i>(preview)</i>: Settings &rarr; Voice and web. The same section turns on the live-facts check for voice and faster web answers.</li>
-  <li><b>Pictures and checking its work:</b> Settings &rarr; Voice and web &rarr; <i>Let the model look at pictures</i> (needs a model marked Vision) and <i>Check work before finishing</i>.</li>
+  <li><b>Voice</b> <i>(preview)</i>: Settings &rarr; Voice. The same pane turns on the live-facts check for voice; faster web answers are in Settings &rarr; Web.</li>
+  <li><b>Pictures and checking its work:</b> Settings &rarr; Chat &rarr; <i>Let the model look at pictures</i> (needs a model marked Vision) and <i>Check work before finishing</i>.</li>
+  <li><b>Code workbench and language servers:</b> Settings &rarr; Code. Each language server is installed only when you ask, at a pinned, checked version.</li>
   <li><b>Qwen4 on oMLX, updating from 1.8.2 or older:</b> run Settings &rarr; <b>Update engines</b> once first; the Model library says so if you forget.</li>
 </ul>
 
